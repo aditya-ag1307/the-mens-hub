@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Men's Hub — Premium Menswear</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+
+  <!-- Announcement Banner -->
+  <div class="banner">
+    PREMIUM MENSWEAR • FORMAL • CASUAL • ETHNIC • ACCESSORIES
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+   <div class="brand">
+        <img src="images/logo.png" alt="Men's Hub Logo" class="logo-img">
+        <span class="logo">The Men's Hub</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#categories">Collections</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#visit-store">Visit Store</a></li>
+      <li><a href="#instagram">Instagram</a></li>
+    </ul>
+    <div class="nav-icons">
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">
+        <i class="ti ti-menu-2"></i>
+      </button>
+    </div>
+  </nav>
+
+  <div class="opening-strip">
+  🎉 GRAND OPENING SOON IN KHARSIA 🎉
+  <br>
+  Dhabra Road • In Front Of Jagdamba Hardware
+</div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#" onclick="toggleMenu()">Home</a></li>
+      <li><a href="#categories" onclick="toggleMenu()">Collections</a></li>
+      <li><a href="#why-us" onclick="toggleMenu()">Why Us</a></li>
+      <li><a href="#visit-store" onclick="toggleMenu()">Visit Store</a></li>
+      <li><a href="#instagram" onclick="toggleMenu()">Instagram</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+        <p class="hero-label">
+            PREMIUM MENSWEAR COLLECTION
+        </p>
+        <h1 class="hero-title">
+            Style For Every Occasion
+        </h1>
+        <p class="hero-body">
+            Formal Wear • Casual Wear • Ethnic Wear • Wedding Collection
+        </p>
+        <div class="hero-actions">
+            <a href="#categories" class="btn-primary">
+                Explore Collections
+            </a>
+            <a href="#visit-store" class="btn-ghost">
+                Visit Store
+            </a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="images/logo.png"
+             alt="The Men's Hub Store">
+    </div>
+</section>
+
+
+
+  <!-- Categories -->
+  <section class="section" id="categories">
+    <div class="section-header">
+      <h2 class="section-title">Explore Our Collections</h2>
+    </div>
+    <div class="categories-grid">
+      <a href="formal.html"
+        class="cat-card"
+        style="background-image:url('images/logo.png')">
+        <div class="cat-content">
+          <p class="cat-title">Formalwear</p>
+          <p class="cat-count">View Collection →</p>
+        </div>
+      </a>
+      <a href="casual.html"
+        class="cat-card"
+        style="background-image:url('images/logo.png')">
+        <div class="cat-content">
+          <p class="cat-title">Casualwear</p>
+          <p class="cat-count">View Collection →</p>
+        </div>
+      </a>
+      <a href="night.html"
+        class="cat-card"
+        style="background-image:url('images/logo.png')">
+        <div class="cat-content">
+          <p class="cat-title">Nightwear</p>
+          <p class="cat-count">View Collection →</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!--Why Us-->
+  <section class="why-us" id="why-us">
+    <p class="why-label">WHY CHOOSE US</p>
+    <h2 class="why-title">
+        Everything A Modern Gentleman Needs
+    </h2>
+    <div class="why-grid">
+        <div class="why-card">
+            <i class="ti ti-shirt"></i>
+            <h3>Premium Menswear</h3>
+            <p>Curated collections for every occasion.</p>
+        </div>
+        <div class="why-card">
+            <i class="ti ti-diamond"></i>
+            <h3>Latest Fashion</h3>
+            <p>Fresh arrivals and trending styles.</p>
+        </div>
+        <div class="why-card">
+            <i class="ti ti-user-star"></i>
+            <h3>Personalized Service</h3>
+            <p>Helping you find the perfect fit.</p>
+        </div>
+        <div class="why-card">
+            <i class="ti ti-crown"></i>
+            <h3>Wedding Collection</h3>
+            <p>Complete outfits for special occasions.</p>
+        </div>
+    </div>
+</section>
+
+
+<!--Address Line-->
+  <section class="visit-store" id="visit-store">
+  <h2>Visit Our Store</h2>
+  <a href="https://maps.google.com/?q=Dhabra+Road+Kharsia+Chhattisgarh"
+    target="_blank"
+    class="address-link">
+    Dhabra Road<br>
+    In Front Of Jagdamba Hardware<br>
+    Kharsia, Chhattisgarh
+  </a>
+  <br><br>
+    <p>
+    🕒 Open Daily: 10:00 AM – 9:00 PM
+    </p>
+        <a href="tel:+919617220666" class="address-link">
+    📞 +91 9617220666
+    </a>
+  </section>
+  <!--Google Map-->
+  <section class="map-section">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3848.9238641738216!2d83.10253011091658!3d21.9886397540359!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a271172aa87333f%3A0x29f79ab6de0076c3!2sThe%20Mens%20Hub!5e1!3m2!1sen!2sin!4v1781081524066!5m2!1sen!2sin"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+
+
+  <!-- Instagram -->
+ <section class="instagram-section" id="instagram">
+    <p class="insta-label">FOLLOW US ON INSTAGRAM</p>
+    <h2 class="insta-title">
+      <a href="https://instagram.com/mens_hub26"
+        target="_blank">
+        @mens_hub26
+      </a>
+    </h2>
+    <p class="insta-text">
+        Latest arrivals • New collections • Store updates
+    </p>
+    <p class="insta-tagline">
+        Follow us for latest arrivals and store updates
+    </p>
+    <div class="insta-gallery">
+        <img src="images/logo.png" alt="Collection 1">
+        <img src="images/logo.png" alt="Collection 2">
+        <img src="images/logo.png" alt="Collection 3">
+        <img src="images/logo.png" alt="Collection 4">
+    </div>
+    <a href="https://instagram.com/mens_hub26"
+       target="_blank"
+       class="insta-btn">
+        View Instagram
+    </a>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <h2 class="footer-brand">
+        THE MEN'S HUB
+    </h2>
+
+    <p class="footer-tagline">
+        Style For Every Occasion
+    </p>
+
+    <div class="footer-links">
+
+        <a href="https://instagram.com/mens_hub26" target="_blank">
+            Instagram
+        </a>
+
+        <span>•</span>
+
+        <a href="https://wa.me/919617220666" target="_blank">
+            WhatsApp
+        </a>
+
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+        © 2026 The Men's Hub
+    </div>
+
+</footer>
